@@ -11,9 +11,9 @@ A ticked box means the solution is in this repository.
 
 | Done | ID | Problem | Biopython / Python tool |
 |---|---|---|---|
-| [ ] | [DNA](https://rosalind.info/problems/dna/) | Counting DNA Nucleotides | `Seq.count` |
-| [ ] | [RNA](https://rosalind.info/problems/rna/) | Transcribing DNA into RNA | `Seq.transcribe` |
-| [ ] | [REVC](https://rosalind.info/problems/revc/) | Complementing a Strand of DNA | `Seq.reverse_complement` |
+| ✅ | [DNA](https://rosalind.info/problems/dna/) | Counting DNA Nucleotides | `Seq.count` |
+| ✅ | [RNA](https://rosalind.info/problems/rna/) | Transcribing DNA into RNA | `Seq.transcribe` |
+| ✅ | [REVC](https://rosalind.info/problems/revc/) | Complementing a Strand of DNA | `Seq.reverse_complement` |
 | [ ] | [GC](https://rosalind.info/problems/gc/) | Computing GC Content | `SeqIO`, `gc_fraction` |
 | [ ] | [HAMM](https://rosalind.info/problems/hamm/) | Counting Point Mutations | `zip` |
 | [ ] | [PROT](https://rosalind.info/problems/prot/) | Translating RNA into Protein | `Seq.translate` |
